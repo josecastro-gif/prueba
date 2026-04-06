@@ -1,0 +1,18 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="ARye}[UdZ/%66lRQ=ior">mySprite</variable><variable id="t{hBKO!IA=2STP@tG+]/">persona</variable></variables><block type="pxt-on-start" id="8#Z;o%N_JS)5-Kke0L1I" x="0" y="0"><statement name="HANDLER"><block type="run_image_animation" id="=b`z8j4)So{D^o5V^m^J"><value name="sprite"><block type="variables_get" id="oL)@Ew(Uw)TWPB4?*7-1"><field name="VAR" id="t{hBKO!IA=2STP@tG+]/">persona</field></block></value><value name="frames"><shadow type="animation_editor" id="zcb8r-5p5.vIss-JF#=o"><field name="frames">[img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`]</field><data>{"commentRefs":[],"fieldData":{"frames":null}}</data></shadow></value><value name="frameInterval"><shadow type="timePicker" id="FPhhx]Xq?]qC8?6F-?w:"><field name="ms">500</field></shadow></value><value name="loop"><shadow type="toggleOnOff" id="_Oc|[/A{I{9h7.XkN@S("><field name="on">false</field></shadow></value></block></statement></block></xml>
